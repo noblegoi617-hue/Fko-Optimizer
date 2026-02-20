@@ -1,0 +1,31 @@
+Run as Admin 
+
+Important Usage Note ⚠️
+To ensure the optimizer works correctly and applies all settings:
+
+Create restore point
+
+Run as Administrator
+
+Right‑click the executable or script.
+
+Select "Run as Administrator".
+
+This is required to allow the optimizer to access system resources and apply performance tweaks.
+
+Step‑by‑Step Optimization
+
+Follow the on‑screen instructions carefully.
+
+The optimizer will guide you through each step (aim settings, FPS adjustments, resource allocation).
+
+Apply changes one by one to avoid errors and ensure maximum effect.
+
+Restart Free Fire After Optimization
+
+Once all steps are complete, restart the game for changes to take effect.
+
+Reminder
+Running without administrator rights may cause the optimizer to fail or skip important settings. Always run as admin and follow the guided steps for best results.
+
+Dev by Knowx001
